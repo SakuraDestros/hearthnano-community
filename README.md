@@ -11,3 +11,12 @@ Chat offline with a local model, create companions and branch conversations. Hos
 ## Source and licensing
 
 [Source archive](HearthNano-Community-0.1.0-Source.zip). Original project code is licensed under Apache 2.0. The bundled llama.cpp component retains its MIT license in assets/llama-license.txt. See [NOTICE](NOTICE) and [usage notes](DISCLAIMER.md).
+
+## First experiment
+
+Start with fictional messages. Make a branch, restart the app and check which messages were retained. Keep exports private and test recovery in a separate unused slot. [Windows client](https://github.com/SakuraDestros/hearth-community)
+
+[Version history](HISTORY.md)
+
+
+[Apache 2.0](LICENSE) ? [Attribution](NOTICE) ? [Usage notes](DISCLAIMER.md)
